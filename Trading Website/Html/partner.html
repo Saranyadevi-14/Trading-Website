@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Become a Partner </title>
+   <link rel="stylesheet" href="css/style.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+.partner-container {
+  max-width: 1500px;
+  margin: 50px auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.partner-image img {
+  width: 420px;
+  max-width: 100%;
+  height: auto;
+}
+.partner-form {
+  flex: 1;
+  min-width: 350px;
+  max-width: 600px;
+}
+.partner-form h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+.partner-form h2 span {
+  color: #b5ff00;
+}
+.partner-form input,
+.partner-form select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  background-color: #fff;
+  color: #000;
+  outline: none;
+}
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+.otp-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  background-color: #b5ff00;
+  color: #000;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.otp-btn:hover {
+  background-color: #9ce300;
+}
+
+/* Contact Info */
+.contact-info {
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.contact-info a {
+  color: #b5ff00;
+  text-decoration: none;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 900px) {
+  .partner-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .form-row {
+    flex-direction: column;
+  }
+}
+.partner-section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.highlight {
+  color: #b5ff00;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 25px;
+  color: #eaeaea;
+  margin-top: 10px;
+}
+
+.divider {
+  margin: 20px auto 40px;
+  width: 80%;
+  border: 0;
+  border-top: 1px solid #555;
+}
+.info-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+.left-col, .right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Info Item */
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+}
+.text h3 {
+  font-size: 20px;
+  color: #b5ff00;
+  margin-bottom: 6px;
+}
+
+.text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #eaeaea;
+  max-width: 460px;
+}
+@media (max-width: 900px) {
+  .info-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+
+  </style>
+  </head>
+<body>
+  <header class="site-header">
+  <div class="brand">
+    <img src="images/logo.jpg" alt="Logo" style="height:45px;">
+  </div>
+ 
+  <nav>
+    <ul id="navMenu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="index.html">Blogs</a></li>
+      <li><a href="partner.html">Become a Partner</a></li>
+    </ul>
+  </nav>
+ <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  <div class="user-icon" title="Account">
+    <a href="login.html" style="color: white;"><i class="fas fa-user"></i></a>
+  </div>
+</header>
+
+  <section class="partner-container">
+    <div class="partner-image">
+      <img src="images/partner.png" alt="TRACO Partner">
+    </div>
+
+    <div class="partner-form">
+      <h2>Welcome to the First Step <br> of Becoming a <span>TRACO</span> Partner</h2>
+
+      <form action="#" method="POST">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required>
+          <input type="text" placeholder="Phone Number" required>
+        </div>
+
+        <input type="email" placeholder="E-Mail Id" required>
+
+        <div class="form-row">
+          <select required>
+            <option value="" disabled selected>Select a City</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Bangalore">Bangalore</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Mumbai">Mumbai</option>
+          </select>
+          <input type="text" placeholder="Pin Code" required>
+        </div>
+
+        <button type="submit" class="otp-btn">Send OTP</button>
+      </form>
+
+      <div class="contact-info">
+        <p>Contact us Alternatively, You can Contact <br> Our Business Partner Team</p>
+        <p><strong>Phone Number:</strong> 022 982231</p>
+        <p><strong>Email id:</strong> <a href="mailto:Businesspartner@tranco.in">Businesspartner@tranco.in</a></p>
+      </div>
+    </div>
+  </section>
+  
+<section class="partner-section">
+  <div class="content">
+    <h2>
+      <span class="highlight">People become partners to earn passive income and grow with a trusted brand.</span>
+    </h2>
+    <p class="subtitle">
+      They get access to high commissions, marketing support, and long-term business potential.
+    </p>
+    <hr class="divider">
+
+    <!-- Two Column Layout -->
+    <div class="info-container">
+      <!-- Left Column -->
+      <div class="left-col">
+        <div class="info-item">
+          <img src="images/icon1.jpg" alt="Technology Icon" class="icon">
+          <div class="text">
+            <h3>Technology</h3>
+            <p>
+              A customer-centric focus on technology with pioneering product launches like TradeTiger, online
+              browser-based trading, installable terminals, mobile, call n trade and in-person trade through branch offices.
+            </p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <img src="images/icon2.jpg" alt="Research Icon" class="icon">
+          <div class="text">
+            <h3>Research</h3>
+            <p>
+              In an information-centric business like ours, knowledge makes all the difference. We deliver quality and in-depth research.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="right-col">
+        <div class="info-item">
+          <img src="images/icon3.jpg" alt="Training Icon" class="icon">
+          <div class="text">
+            <h3>Training</h3>
+            <p>
+              Comprehensive training for the business partner and their employees at the nearest branch.
+            </p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <img src="images/icon4.jpg" alt="Marketing Support Icon" class="icon">
+          <div class="text">
+            <h3>Marketing Support</h3>
+            <p>
+              Facilitating business development by client level events, and activities for your outlet.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Left Side Logo & Social Media -->
+    <div class="footer-brand">
+       <img src="images/logo.jpg" alt="Logo" style="height:45px;">
+      <p class="get-in-touch">Get in Touch</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i><img src="images/foot1.jpg"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="footer-links">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Trade Investor</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Become a Partner</a></li>
+      </ul>
+    </div>
+
+    <!-- Information Section -->
+    <div class="footer-links">
+      <h4>Information</h4>
+      <ul>
+        <li><a href="#">Market Explore</a></li>
+        <li><a href="#">Ready Token</a></li>
+        <li><a href="#">Main Option</a></li>
+        <li><a href="#">File Checking</a></li>
+      </ul>
+    </div>
+
+    <!-- Resources Section -->
+    <div class="footer-links">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">FAQ's</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Doc</a></li>
+        <li><a href="#">Press Kit</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter Section -->
+    <div class="footer-newsletter">
+      <h4>Newsletter</h4>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter Your Email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="newsletter-desc">NFT’s are Transforming the way Commerce is a Transacted.</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 TRACO. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

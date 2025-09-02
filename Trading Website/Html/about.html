@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    :root{
+      --bg:#0e1313;
+      --panel:#0f1919;
+      --text:#e6efef;
+      --muted:#b9c1c1;
+      --accent:#c7ff00; /* lime */
+    }
+.hero-wrap {
+  margin: 36px auto 60px;
+  padding: 28px 22px;
+  max-width: 900;
+  width: 100%;
+}
+
+.hero {
+  background-image: url('images/about.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: auto;
+  border-radius: 70px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  border: 6px solid rgba(0, 0, 0, 0.25);
+  width: 100%;
+  height: 200px;
+}
+
+/* Dark overlay to improve text contrast */
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0; top: 0;
+  right: 0; bottom: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35));
+  mix-blend-mode: multiply;
+}
+
+.hero-title {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.92);
+  letter-spacing: -1px;
+}
+
+.hero-title .brand-word {
+  color: var(--accent);
+  margin-left: 6px;
+}
+
+/* Who section */
+.who {
+  max-width: 1100px;
+  margin: 40px auto 120px;
+  padding: 30px 18px;
+  text-align: center;
+}
+
+.who h2 {
+  font-size: 36px;
+  margin: 18px 0 14px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.who h2 .highlight {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.who p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: var(--text);
+  max-width: 920px;
+  margin: 18px auto;
+}
+@media (max-width: 767px) {
+  .hero-wrap {
+    padding: 16px;
+    margin: 20px auto 40px;
+  }
+
+  .hero {
+    height: 200px;
+    border-radius: 30px;
+    border-width: 3px;
+  }
+
+  .hero-title {
+    font-size: 32px;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .who {
+    padding: 15px;
+    margin: 20px auto 60px;
+  }
+
+  .who h2 {
+    font-size: 24px;
+  }
+
+  .who p {
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 0 10px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hero-wrap {
+    padding: 22px;
+    margin: 28px auto 50px;
+  }
+
+  .hero {
+    height: 250px;
+    border-radius: 40px;
+    border-width: 4px;
+  }
+
+  .hero-title {
+    font-size: 44px;
+    gap: 8px;
+  }
+
+  .who {
+    padding: 20px;
+    margin: 30px auto 80px;
+  }
+
+  .who h2 {
+    font-size: 28px;
+  }
+
+  .who p {
+    font-size: 18px;
+    line-height: 1.7;
+  }
+}
+
+.mv-section {
+  display: flex;
+  flex-direction: column;
+  max-width: 1500px;
+  margin: 80px auto;
+  padding: 20px;
+  gap: 40px;
+}
+
+.mv-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  gap: 30px;
+  position: relative;
+}
+
+.mv-card:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.mv-card img {
+  width: 50%;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  object-fit: cover;
+}
+
+.mv-content {
+  background: white;
+  color: black;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 500px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  z-index: 2;
+}
+
+.mv-content h3 {
+  font-size: 28px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.mv-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+@media (max-width: 767px) {
+  .mv-section {
+    padding: 10px;
+    gap: 30px;
+  }
+
+  .mv-card {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .mv-card:nth-child(even) {
+    flex-direction: column;
+  }
+
+  .mv-card img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  .mv-content {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  }
+
+  .mv-content h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .mv-content p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .mv-section {
+    padding: 15px;
+    gap: 35px;
+  }
+
+  .mv-card {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .mv-card:nth-child(even) {
+    flex-direction: column;
+  }
+
+  .mv-card img {
+    width: 90%;
+    border-radius: 10px;
+  }
+
+  .mv-content {
+    max-width: 90%;
+    text-align: center;
+    padding: 20px;
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(5px);
+  }
+
+  .mv-content h3 {
+    font-size: 24px;
+  }
+
+  .mv-content p {
+    font-size: 16px;
+  }
+}
+/* Section Container */
+.choose-traco {
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.choose-traco h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 50px;
+}
+
+.choose-traco h2 span {
+  color: #7aff00; /* TRACO Accent Color */
+}
+
+/* Cards Grid Layout */
+.choose-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Individual Card Styling */
+.choose-card {
+  background: linear-gradient(145deg, #e7e1e1, #f1f1f1);
+  border-radius: 18px;
+  padding: 30px 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.choose-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* Icon Style */
+.choose-card .icon {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 18px;
+}
+
+.choose-card .icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.choose-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #000;
+}
+
+.choose-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+@media (max-width: 1024px) {
+  .choose-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .choose-card {
+    padding: 25px 18px;
+  }
+}
+@media (max-width: 767px) {
+  .choose-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .choose-card {
+    padding: 20px 15px;
+    border-radius: 14px;
+  }
+
+  .choose-card h3 {
+    font-size: 16px;
+  }
+
+  .choose-card p {
+    font-size: 13px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+  <div class="brand">
+    <img src="images/logo.jpg" alt="Logo" style="height:45px;">
+  </div>
+  
+  <nav>
+    <ul id="navMenu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="index.html">Blogs</a></li>
+      <li><a href="partner.html">Become a Partner</a></li>
+    </ul>
+  </nav>
+ <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  <div class="user-icon" title="Account">
+    <a href="login.html" style="color: white;"><i class="fas fa-user"></i></a>
+  </div>
+</header>
+<main>
+  <div class="hero-wrap">
+    <section class="hero" role="img" aria-label="city trading background">
+      <div class="hero-title">
+        <span>About</span>
+        <span class="brand-word">TRACO</span>
+      </div>
+    </section>
+  </div>
+
+  <section class="who">
+    <h2>Who are <span class="highlight">We?</span></h2>
+    <p>With over 20 years of experience in the financial markets, we’re more than just a trading platform — we’re a trusted partner in your trading journey.</p>
+    <p>Built on transparency, performance, and community, we’re here to help you trade smarter and grow stronger — every step of the way.</p>
+  </section>
+</main>
+
+  
+  <section class="mv-section">
+<div class="mv-card">
+<img src="images/about2.png" alt="Our Mission">
+<div class="mv-content">
+<h3>Our Mission</h3>
+<p>Our mission is to empower traders of all levels with cutting-edge tools, expert guidance, and funding opportunities that unlock real potential.</p>
+</div>
+</div>
+
+<div class="mv-card">
+<img src="images/about2.png" alt="Our Vision">
+<div class="mv-content">
+<h3>Our Vision</h3>
+<p>We envision a future where financial opportunity is accessible, transparent, and driven by innovation — empowering traders to grow, connect, and succeed on their own terms.</p>
+</div>
+</div>
+</section>
+
+<section class="choose-traco">
+  <h2>Why Choose <span>TRACO</span></h2>
+  <div class="choose-cards">
+    
+    <div class="choose-card">
+      <div class="icon">
+        <img src="images/card1.jpg" alt="Research & Recommended Stock">
+      </div>
+      <h3>Research & Recommended Stock</h3>
+      <p>Get expert-researched stocks and accurate recommendations to maximize your returns.</p>
+    </div>
+    
+    <div class="choose-card">
+      <div class="icon">
+        <img src="images/card2.jpg" alt="Happy Investors">
+      </div>
+      <h3>Join Our Community</h3>
+      <p>Be part of our 5 Million+ happy investors community and grow with us.</p>
+    </div>
+    
+    <!-- Card 3 -->
+    <div class="choose-card">
+      <div class="icon">
+        <img src="images/card3.jpg" alt="Invest in All-in-One Platform">
+      </div>
+      <h3>Invest in All-in-One Platform</h3>
+      <p>Manage, invest, and trade all in one seamless platform with ease and flexibility.</p>
+    </div>
+    
+    <!-- Card 4 -->
+    <div class="choose-card">
+      <div class="icon">
+        <img src="images/card4.jpg" alt="Personalized Service">
+      </div>
+      <h3>Personalized Service</h3>
+      <p>Get personalized support at our 160+ branches across India whenever you need us.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Left Side Logo & Social Media -->
+    <div class="footer-brand">
+       <img src="images/logo.jpg" alt="Logo" style="height:45px;">
+      <p class="get-in-touch">Get in Touch</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i><img src="images/foot1.jpg"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="footer-links">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Trade Investor</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Become a Partner</a></li>
+      </ul>
+    </div>
+
+    <!-- Information Section -->
+    <div class="footer-links">
+      <h4>Information</h4>
+      <ul>
+        <li><a href="#">Market Explore</a></li>
+        <li><a href="#">Ready Token</a></li>
+        <li><a href="#">Main Option</a></li>
+        <li><a href="#">File Checking</a></li>
+      </ul>
+    </div>
+
+    <!-- Resources Section -->
+    <div class="footer-links">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">FAQ's</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Doc</a></li>
+        <li><a href="#">Press Kit</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter Section -->
+    <div class="footer-newsletter">
+      <h4>Newsletter</h4>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter Your Email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="newsletter-desc">NFT’s are Transforming the way Commerce is a Transacted.</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 TRACO. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome Icons CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
